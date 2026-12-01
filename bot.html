@@ -1,0 +1,21 @@
+<!doctype html><html lang="en-ZA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BasketWiseBot · TrolleyTjeka</title><meta name="robots" content="noindex"><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.5;color:#1d2320;background:#f6f5f1}code,pre{background:#e9e7e0;padding:2px 4px;border-radius:4px}pre{padding:10px}</style></head>
+<body><main class="wrap" style="max-width:760px;padding-top:24px;padding-bottom:48px"><p><a href="https://basketwise-byy.pages.dev/">← TrolleyTjeka</a></p><div class="card">
+<h1>BasketWiseBot</h1>
+<p><b>BasketWiseBot is the price-reading bot of TrolleyTjeka</b> (formerly BasketWise; renamed in December 2026). The bot keeps its name for now so that site owners who know it can keep recognising it.</p>
+<p>BasketWiseBot reads public grocery prices once a day so that shoppers can compare supermarkets, including the cost of travelling to them or having groceries delivered. Every price links back to the retailer's own product page.</p>
+<h2>How it behaves</h2>
+<ul>
+<li><b>Identifies itself.</b> User-Agent: <code>Mozilla/5.0 (compatible; BasketWiseBot/1.0; +https://basketwise-byy.pages.dev/bot.html)</code>. It is never disguised.</li>
+<li><b>Follows robots.txt</b>, including <code>Crawl-delay</code> and <code>Visit-time</code>, and applies the most specific rule as the robots.txt standard (RFC 9309) requires.</li>
+<li><b>Paces itself:</b> at least 3 seconds between requests to a site (longer where robots.txt asks), one request at a time, early in the morning.</li>
+<li><b>Backs off</b> on 403, 429 or 503 responses and stops visiting a site for the day after repeated refusals.</li>
+<li><b>Respects blocks:</b> it does not read sites that block automated tools.</li>
+</ul>
+<h2>What it keeps</h2>
+<p>Product name, barcode, pack size, price, promotion text and the product page address. No images, descriptions, reviews or personal information.</p>
+<h2>Site owners</h2>
+<p>To ask us to slow down or stop, e-mail <a href="mailto:bjorn@bluestoneprop.co.za">bjorn@bluestoneprop.co.za</a>. We act within one business day. You can also add the following to your robots.txt, which the bot obeys automatically:</p>
+<pre>User-agent: BasketWiseBot
+Disallow: /</pre>
+<p>We would much rather use an official product and price feed than read your website. If you can offer one, please get in touch.</p>
+</div></main></body></html>
